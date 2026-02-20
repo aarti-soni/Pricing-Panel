@@ -144,8 +144,6 @@ body {
   background-color: white;
   border-radius: 0.5em;
   text-align: center;
-  /* margin: 15px; removed */
-  /*added*/
   padding: 15px 25px;
   min-height: 50vh;
   max-width: 960px;
@@ -159,15 +157,14 @@ body {
 .pricing-header {
   margin-bottom: 2em;
   color: #888;
-  /* text-transform: uppercase; removed*/
   font-weight: 600;
   letter-spacing: 1px; /*added*/
 }
 
 .pricing-plan {
   border-bottom: 1px solid #e1f1ff;
-  margin: 1.2em 0em;
-  padding: 1.2em 0em;
+  margin: 1em 0em;
+  padding: 0.5em 0em;
 }
 
 .pricing-plan:last-child {
@@ -177,35 +174,34 @@ body {
 .pricing-img {
   max-width: 100%;
   margin-bottom: 25px;
-  /* height: 160px; removed */
+  width: 215px;
+  height: 136px;
 }
 
 .pricing-features {
   color: #248aff;
   list-style: none;
-  margin: 1rem;
+  /* margin: 1rem; */
 }
 
 .pricing-features-item {
-  /* margin: 1rem; */
   padding: 1em 0;
   font-size: 15px;
   border-top: 1px solid #e1f1ff;
   letter-spacing: 1px;
-  /* margin-bottom: 0px; */
   font-weight: 600;
 }
 
 .pricing-features-item:last-child {
   border-bottom: 1px solid #e1f1ff;
-  /* margin-top: 0px; */
 }
 
 .pricing-price {
   color: #248aff;
-  display: block; /* added */
+  display: block;
   font-weight: 900;
   font-size: xx-large;
+  margin-top: 1em;
 }
 
 .pricing-button {
@@ -225,13 +221,11 @@ body {
   color: white;
 }
 
-/* added */
 .pricing-button:hover,
 .pricing-button:focus {
   background-color: #e1f1ff;
 }
 
-/* added */
 .pricing-button.is-featured:hover,
 .pricing-button.is-featured:focus {
   background-color: #269aff;
@@ -250,21 +244,3 @@ body {
     border-right: none;
   }
 }
-
-/* @media only screen and (max-width: 600px) {
-  .pricing-table {
-    flex-direction: column;
-  }
-}
-
-@media only screen and (min-width: 601px) and (max-width: 1024px) {
-  .pricing-table {
-    flex-direction: column;
-  }
-}
-
-@media only screen and (min-width: 1025px) {
-  .pricing-table {
-    flex-direction: row;
-  }
-} */
